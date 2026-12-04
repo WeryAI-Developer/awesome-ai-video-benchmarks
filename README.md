@@ -9,7 +9,7 @@ An open, reproducible benchmark suite of **50 standardized prompts**, **model sp
 - **Video**: **Seedance 2.5**, **Kling 4.0 (Full / Flash)**, **Google Veo 3 / 3.1**, **Runway Gen-4.5**, **Sora 2**
 - **Image**: **Midjourney Niji 8**, **Kling Image 4.0**, **GPT Image 2.5 (Flare / Sunburst)**
 
-Curated by the engineering team behind **[Wery (`wery.ai`)](https://www.wery.ai/en)** — our flagship multi-agent autonomous AI creative studio — alongside companion single-purpose tools on our Gen-1 manual workbench **[WeryAI (`weryai.com`)](https://www.weryai.com/)**.
+Curated by the engineering team behind **[Wery (`wery.ai`)](https://www.wery.ai/en)** — an AI Expert Team &amp; virtual creative studio for goal-driven multi-stage production — and **[WeryAI (`weryai.com`)](https://www.weryai.com/)**, an all-in-one direct AI video &amp; image generator platform with standalone model and post-production tools.
 
 ---
 
