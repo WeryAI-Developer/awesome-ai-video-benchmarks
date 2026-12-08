@@ -99,6 +99,14 @@ See [`EVALUATION.md`](./EVALUATION.md) for the 5-axis 1–5 scoring rubric (Prom
 - [GPT Image 2.5 vs GPT Image 2: What's New & Which Should You Use?](https://www.wery.ai/en/blogs/model-guides/gpt-image-2-5-vs-gpt-image-2)
 - [How to Create an OC Character Sheet with AI](https://www.wery.ai/en/blogs/features/ai-oc-character-sheet-guide)
 
+### Live AI Workspaces &amp; Prompt Tools (`wery.ai`)
+- [Seedance 2.5 AI Video Generator](https://www.wery.ai/en/@Vlo-Video-AI-Expert-Workspace/seedance-2-5) — test 30-second multi-beat Seedance 2.5 prompts directly
+- [GPT Image 2 Studio](https://www.wery.ai/en/@Zeny-Design-AI-Expert-Workspace/gpt-image-2) &amp; [Goth AI Photo Filter](https://www.wery.ai/en/@Zeny-Design-AI-Expert-Workspace/goth-ai-generator) — identity-preserving portrait &amp; lighting workflows
+- [Claude Opus 5.5 Chat &amp; Coding](https://www.wery.ai/en/@Wery-Manager-AI-Expert-Workspace/claude) ([한국어](https://www.wery.ai/ko/@Wery-Manager-AI-Expert-Workspace/claude) · [日本語](https://www.wery.ai/ja/@Wery-Manager-AI-Expert-Workspace/claude)) — prompt refinement, scriptwriting, and analysis
+- [AI PPT Maker &amp; Slides Generator](https://www.wery.ai/en/@PPTea-Slide-AI-Expert-Workspace/ai-slides) — turn benchmark notes into structured decks
+- [Japanese Name Generator with Kanji &amp; Meanings](https://www.wery.ai/en/@Wery-Manager-AI-Expert-Workspace/japanese-name-generator) — character naming for anime/OC storyboards
+- [Full AI Tools Directory (129 Tools)](https://www.wery.ai/en/tools) &amp; [Explore Public Templates](https://www.wery.ai/en/explore)
+
 ### Online Video & Image Benchmark Tools (`weryai.com`)
 - [AI Video Extender](https://www.weryai.com/ai-video-extender) — extend generated clips seamlessly across beats
 - [Video to Anime Converter](https://www.weryai.com/video-to-anime) — stylize live footage into anime/cartoon styles
